@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Power Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <canvas id="powerBarChart"></canvas>
+        <h1>Solar Power Prediction</h1>
+        <form id="predictionForm">
+            <div class="input-group">
+                <label for="moduleTemp">Module Temperature (°C):</label>
+                <input type="number" id="moduleTemp" name="moduleTemp" required>
+            </div>
+            <div class="input-group">
+                <label for="ambTemp">Ambient Temperature (°C):</label>
+                <input type="number" id="ambTemp" name="ambTemp" required>
+            </div>
+            <div class="input-group">
+                <label for="windSpeed">Wind Speed (m/s):</label>
+                <input type="number" id="windSpeed" name="windSpeed" required>
+            </div>
+            <div class="input-group">
+                <label for="irradiance">Irradiance (W/m²):</label>
+                <input type="number" id="irradiance" name="irradiance" required>
+            </div>
+            <div class="input-group">
+                <label for="dcCurrent">DC Current (A):</label>
+                <input type="number" id="dcCurrent" name="dcCurrent" required>
+            </div>
+            <button type="submit" class="submit-btn">Predict Power</button>
+        </form>
+
+        <div id="predictionResult" class="result">
+            <h2>Predicted Power: <span id="predictedPower">-</span> Watts</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

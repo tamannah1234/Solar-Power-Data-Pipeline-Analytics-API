@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Environment variables (DB credentials)
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Build / dist (if any)
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Database files (local)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+temp/
+tmp/
+uploads/
+
+# Package lock (optional)
+package-lock.json
